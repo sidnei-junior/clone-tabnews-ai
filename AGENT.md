@@ -18,6 +18,7 @@ Orientações para agentes de IA ao trabalhar neste repositório.
 npm run dev     # servidor de desenvolvimento
 npm run build   # build de produção
 npm run start   # servidor de produção (após o build)
+npm run lint    # verifica o código com ESLint
 ```
 
 ## Convenções
