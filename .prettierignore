@@ -1,0 +1,11 @@
+# Ignore artifacts:
+build
+coverage
+
+# Skills de agentes de IA (conteúdo de terceiros)
+.agents
+.claude
+skills-lock.json
+
+# Gerado pelo npm
+package-lock.json
