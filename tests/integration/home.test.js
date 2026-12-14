@@ -8,7 +8,8 @@ describe("GET /", () => {
     const body = await response.text();
 
     expect(response.status).toBe(200);
-    expect(body).toContain("Em construção");
+    // Verifica o título visível (o <title> da aba também contém o texto).
+    expect(body).toMatch(/<h1[^>]*>Em construção<\/h1>/);
   });
 });
 
