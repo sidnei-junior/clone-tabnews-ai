@@ -22,3 +22,10 @@ describe("GET /api/v1/status", () => {
     });
   });
 });
+
+// Teste sem expect de propósito para testar o CI.
+describe("GET /api/v1/status sem verificação", () => {
+  test("faz a requisição", async () => {
+    await fetch(`${baseUrl}/api/v1/status`);
+  });
+});
